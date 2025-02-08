@@ -1,12 +1,12 @@
-unit LUX.Quaternion;
+Ôªøunit LUX.Quaternion;
 
-interface //#################################################################### Å°
+interface //#################################################################### ‚ñ†
 
 uses LUX.D3, LUX.D4x4;
 
-type //$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$Åy T Y P E Åz
+type //$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$„Äê T Y P E „Äë
 
-     //$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$Åy R E C O R D Åz
+     //$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$„Äê R E C O R D „Äë
 
      //%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% TSingleQ
 
@@ -112,7 +112,7 @@ type //$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
        function Normalize :Boolean;
      end;
 
-//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$Åy R O U T I N E Åz
+//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$„Äê R O U T I N E „Äë
 
 function DotProduct( const A_,B_:TSingleQ ) :Single; overload;
 function DotProduct( const A_,B_:TDoubleQ ) :Double; overload;
@@ -141,12 +141,12 @@ function Pow( const Q_: TDoubleQ; const N_:Double ) :TDoubleQ; overload;
 function Pows( const Qs_:TArray<TSingleQ>; const Ts_:TArray<Single> ) :TSingleQ; overload;
 function Pows( const Qs_:TArray<TDoubleQ>; const Ts_:TArray<Double> ) :TDoubleQ; overload;
 
-implementation //############################################################### Å°
+implementation //############################################################### ‚ñ†
 
 uses System.Math,
      LUX;
 
-//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$Åy R E C O R D Åz
+//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$„Äê R E C O R D „Äë
 
 //%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% TSingleQ
 
@@ -782,7 +782,7 @@ begin
      if Result then Self := Self / L;
 end;
 
-//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$Åy R O U T I N E Åz
+//$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$„Äê R O U T I N E „Äë
 
 function DotProduct( const A_,B_:TSingleQ ) :Single;
 begin
@@ -916,7 +916,7 @@ end;
 
 function Exp( const Q_:TSingleQ ) :TSingleQ;
 var
-   L2, L, E, C, S: Single;
+   L2, L, E, C, S :Single;
 begin
      L2 := Q_.I.Siz2;
 
@@ -940,7 +940,7 @@ end;
 
 function Exp( const Q_:TDoubleQ ) :TDoubleQ;
 var
-   L2, L, E, C, S: Double;
+   L2, L, E, C, S :Double;
 begin
      L2 := Q_.I.Siz2;
 
@@ -998,4 +998,4 @@ begin
      Result := Exp( Result );
 end;
 
-end. //######################################################################### Å°
+end. //######################################################################### ‚ñ†
